@@ -1,0 +1,81 @@
+Milestone – Career-Ready Data Analytics Lessons
+
+🔹 Lesson 1: Recap – From Data to Decisions
+==============================================
+Summary:
+Data Analytics = turning raw data into business action.
+You now know how to:
+Clean & preprocess data (Pandas, SQL)
+Perform EDA & visualization (Seaborn, Power BI)
+Build dashboards & reports
+Draw insights that impact revenue and efficiency
+
+Example:
+Swiggy reduced delivery delays by 15% after identifying peak-hour bottlenecks through data analysis.
+
+Video: Full Data Analytics Roadmap Recap – 15 mins
+
+
+🔹 Lesson 2: Building Your Data Portfolio
+=============================================
+Summary:
+Recruiters love seeing real projects.
+Include 3–5 GitHub folders with:
+Problem statement
+Dataset link
+Code & visualization
+Insights & recommendations
+
+Example Projects:
+Sales Dashboard (Power BI)
+HR Attrition Analysis (Python + Excel)
+Customer Segmentation (SQL + Pandas)
+Time Series Forecasting (ARIMA/LSTM)
+
+Video: How to Build a Data Analytics Portfolio – 12 mins
+
+
+🔹 Lesson 3: Interview Preparation Guide
+============================================
+Summary:
+Focus on these key interview areas:
+SQL Queries (JOIN, GROUP BY, WINDOW)
+Data Cleaning & EDA logic
+Business understanding questions
+Power BI/Tableau storytelling
+
+Example Questions:
+“How do you handle missing values?”
+“Explain correlation vs causation.”
+“What metrics would you track for a new e-commerce feature?”
+
+Video: Top 20 Data Analyst Interview Questions – 20 mins
+
+
+🔹 Lesson 4: Resume & LinkedIn Optimization
+=================================================
+Summary:
+Your resume and LinkedIn profile should highlight measurable results.
+Start with: “Data Analyst skilled in Python, SQL, Power BI”
+Add metrics: “Improved sales reporting speed by 40%”
+Add GitHub & project links
+
+Video: Data Analyst Resume & LinkedIn Tips – 15 mins
+
+
+🔹 Lesson 5: Capstone Case Study – Business Growth Insights
+==============================================================
+Summary:
+A company wants to boost revenue by 20%.
+Your role as a Data Analyst:
+Clean & analyze sales + marketing data
+Find top-performing regions
+Visualize monthly growth trends
+Recommend actionable insights
+
+Example:
+Your analysis shows digital ads in Tier-2 cities outperform metros by 30%. → Increase regional ad spend!
+
+Video: Capstone Business Case Study – 25 mins
+
+
